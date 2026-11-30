@@ -13,4 +13,4 @@ Importa el repo en Vercel → Framework preset: **Other** → Deploy. No requier
 El botón "Salida rápida" (y la tecla Esc) reemplaza la página por Google sin dejar el sitio en el historial de "atrás".
 
 ## Foto
-La foto de Constanza se carga desde el CDN de Higgsfield. Para que no dependa de un servicio externo, sube la imagen al repo como `img/constanza.jpg` y reemplaza la URL en `index.html` (aparece 3 veces).
+La foto de Constanza está en `img/constanza.jpg` (880×1100) y `img/constanza-avatar.jpg`.
